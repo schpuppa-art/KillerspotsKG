@@ -1,0 +1,27 @@
+# MSVC build artifacts
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# AviSynth temp / generated
+*.avs.scenes.txt
+_ks_tuner_wrapper.avs
+*.lwi
+*.dgi
+
+# Editor / OS
+.vscode/
+.idea/
+*~
+.DS_Store
+Thumbs.db
