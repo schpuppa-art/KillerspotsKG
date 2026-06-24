@@ -189,6 +189,14 @@ cl /LD /EHsc /O2 KillerSpotsMask.cpp
 
 Put `KillerSpotsMask.dll` and `KillerSpotsKG.avsi` in the AviSynth+ plugins64 directory. Delete the old DLL before replacing it.
 
+## Contributors
+
+[#contributors](#contributors)
+
+- **Shurik Pronkin** — `shurik_pronkin` ([@schpuppa-art](https://github.com/schpuppa-art)) — author and maintainer
+
+See [`CONTRIBUTORS.md`](CONTRIBUTORS.md).
+
 ## Credits and license
 
 [#credits-and-license](#credits-and-license)
